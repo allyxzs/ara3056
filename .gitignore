@@ -1,0 +1,24 @@
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*~
+
+# Node (tests only; the page itself has no dependencies)
+node_modules/
+npm-debug.log*
+
+# Local story drafts and exports
+*.local.md
+drafts-private/
+exports/
+
+# Build / deploy artifacts
+_site/
+dist/
+*.zip
